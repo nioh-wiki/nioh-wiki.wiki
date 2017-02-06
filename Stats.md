@@ -44,7 +44,7 @@ Increasing core stats will increase secondary stats. These stats may also be aff
 | LIFE                     | Your maximum health points.              | `BODY` (A), `STAMINA` (B-), `SKILL` (C+), `HEART` (C), `STRENGTH` (C), `DEXTERITY` (C), `MAGIC` (C), `SPIRIT` (C) |
 | KI                       | Your energy pool for performing actions. You consume Ki when attacking, dodging, guarding an attack, or being hit by an attack. Ki regenerates over time. Higher Ki values will let you perform more actions before running out of Ki. If your Ki reaches zero you will be momentarily incapacitated and your Ki will regenerate after a second, therefore you should never let your Ki run empty. You can replenish Ki more quickly by performing a `KI BURST`. Ki usage varies by your Stance. | `HEART` (A), `SKILL` (F)                 |
 | ATTACK                   | Melee or ranged attack power. Affects how much damage your weapons deal against enemies. | Varies by weapon type.                   |
-| DEFENSE                  | Affects how much damage you receive from attacks. | `Spirit` (C+) , `Magic` (C), Varies by armor type. |
+| DEFENSE                  | Affects how much damage you receive from attacks. | `SPIRIT` (C+) , `MAGIC` (C), Varies by armor type. |
 | EQUIPMENT WEIGHT MAX     | Higher values allow you to equip heavier weapons and armor. | `STAMINA` (A), `STRENGTH` (F)            |
 | EQUIPMENT WEIGHT RATE    | Your current `EQUIPMENT WEIGHT` divided by `EQUIPMENT WEIGHT MAX`. This value determines your `AGILITY`. |                                          |
 | KI PULSE                 | Higher values increase the amount of `KI` restored by a `KI PULSE`. | `SKILL` (A), `STRENGTH` (B)              |
