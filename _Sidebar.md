@@ -1,3 +1,2 @@
-### CHARACTER
-
+#### CHARACTER
 - [[STATS|Stats]]
