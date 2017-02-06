@@ -8,7 +8,7 @@ Go **[here](https://github.com/join)** to create a Github account.
 
 ## 2. REQUEST COLLABORATION
 
-[**Create an Issue**](https://github.com/nioh-wiki/nioh-wiki/issues) that requests collaboration access to the Wiki. Once I grant you access, you will be able to edit the Wiki freely. Please edit responsibility and use **Revision Control** to compare page revisions and undo or correct edits.
+[**Create an Issue**](https://github.com/nioh-wiki/nioh-wiki/issues/new) that requests collaboration access to the Wiki. Once I grant you access, you will be able to edit the Wiki freely. Please edit responsibility and use **Revision Control** to compare page revisions and undo or correct edits.
 
 ## 3. USE A MARK DOWN EDITOR (OPTIONAL)
 
