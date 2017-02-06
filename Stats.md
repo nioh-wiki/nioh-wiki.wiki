@@ -14,7 +14,7 @@ The ARMOR column indicates the stat is a requirement for that armor type.
 
 The SECONDARY column is an estimate on each stats scaling per level. This was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but an estimation to give you a sense of how stats scale per level.
 
-| CORE      | DESCRIPTION *(IN-GAME)*                  | WEAPONS (SCALING)                        | ARMOR                         | SECONDARY (SCALING)                      |
+| CORE      | DESCRIPTION *(IN-GAME)*                  | WEAPONS *(SCALING)*                      | ARMOR                         | SECONDARY *(SCALING)*                    |
 | :-------- | :--------------------------------------- | ---------------------------------------- | ----------------------------- | ---------------------------------------- |
 | BODY      | Affects life and resistance to poison and paralysis. | `SPEARS` (B+), `RIFLES` (C+), `AXES` (D+), `KUSARIGAMA` (D+) | `LIGHT ARMOR`, `MEDIUM ARMOR` | `LIFE` (A), `SAMURAI SKILL POINTS` (B), `VS POISON` (D), `VS PARALYSIS` (D) |
 | HEART     | Affects Ki.                              | `SWORDS` (B+), `BOWS` (B+), `DUAL SWORDS` (C+) |                               | `KI` (A), `SAMURAI SKILL POINTS` (B), `LIFE` (C) |
@@ -48,7 +48,7 @@ Increasing core stats will increase secondary stats. These stats may also be aff
 
 > **IMPORTANT** - When you view these stats from the Level Up interface, they do not reflect your currently equipped armor and weapons (with the exception of the Attack stats), and they do not reflect active status effects. When you view these stats from the Character Status interface, they will reflect your currently equipped armor and weapons, and active status effects.
 
-| SECONDARY                | DESCRIPTION                              | CORE (SCALING)                           |
+| SECONDARY                | DESCRIPTION                              | CORE *(SCALING)*                         |
 | ------------------------ | ---------------------------------------- | ---------------------------------------- |
 | LIFE                     | Your maximum health points.              | `BODY` (A), `STAMINA` (B-), `SKILL` (C+), `HEART` (C), `STRENGTH` (C), `DEXTERITY` (C), `MAGIC` (C), `SPIRIT` (C) |
 | KI                       | Your energy pool for performing actions. You consume Ki when attacking, dodging, guarding an attack, or being hit by an attack. Ki regenerates over time. Higher Ki values will let you perform more actions before running out of Ki. If your Ki reaches zero you will be momentarily incapacitated and your Ki will regenerate after a second, therefore you should never let your Ki run empty. You can replenish Ki more quickly by performing a `KI BURST`. Ki usage varies by your Stance. | `HEART` (A), `SKILL` (F)                 |
@@ -109,7 +109,7 @@ These stats are found on armor, and contribute to your overall secondary stats.
 
 These stats are found on Guardian Spirits and their Living Weapon.
 
-| STAT              | DESCRIPTION (IN-GAME)                    |
+| STAT              | DESCRIPTION *(IN-GAME)*                  |
 | ----------------- | ---------------------------------------- |
 | MIGHT             | The speed at which the `LIVING WEAPON GAUGE` decreases if you are hit while using the Living Weapon. |
 | ACTION            | Amount the `LIVING WEAPON GAUGE` is reduced when you consume `KI` while using the Living Weapon. The higher it is, the more you can use it. |
