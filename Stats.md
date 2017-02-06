@@ -1,4 +1,4 @@
-### CHARACTER > STATS
+#### CHARACTER > STATS
 
 ------
 
