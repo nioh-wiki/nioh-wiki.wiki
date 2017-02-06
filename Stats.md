@@ -1,3 +1,5 @@
+#### CHARACTER > STATS
+
 ## CORE STATS
 
 There are 8 core stats, and most of them boost specific weapon and armor types more than others. You should chose your core stats carefully based on the weapons and armor type you plan to equip. Don't equip armor or weapons if your build gives them D+ or worse rating, and prefer B+ for your primary weapon and armor.
