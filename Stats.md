@@ -8,7 +8,7 @@ There are 8 core stats, and most of them boost specific weapon and armor types m
 
 These stats can be allocated on the Level Up interface when you acquire enough `AMRITA`.
 
-The scaling on weapons, armor and secondary stats was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but rather an estimation to give you a sense of how stats scale.
+The scaling on weapons, armor, and secondary stats was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but rather an estimation to give you a sense of how stats scale.
 
 | CORE      | DESCRIPTION *(IN-GAME)*                  | WEAPONS (`ATTACK`)                       | ARMOR (`DEFENSE`)                       | SECONDARY (SCALING)                      |
 | :-------- | :--------------------------------------- | ---------------------------------------- | --------------------------------------- | ---------------------------------------- |
@@ -17,7 +17,7 @@ The scaling on weapons, armor and secondary stats was determined by comparing ea
 | STAMINA   | Affects life and how much weight you can carry. | `CANNONS` (B+), `AXES` (C+)              | `HEAVY ARMOR` (B+)                      | `EQUIPMENT WEIGHT MAX` (A), `LIFE` (B-), `SAMURAI SKILL POINTS` (B) |
 | STRENGTH  | Amount required to activate the special effects of heavier weapons and armor. | `AXES` (B+), `SPEARS` (C), `SWORDS` (D+), `DUAL SWORDS` (D+) | `MEDIUM ARMOR` (B+), `HEAVY ARMOR` (C+) | `KI PULSE` (B), `SAMURAI SKILL POINTS` (B), `LIFE` (C), `EQUIPMENT WEIGHT MAX` (F) |
 | SKILL     | The amount required to activate the special effects of more technical weapons and armor. | `DUAL SWORDS` (B+), `RIFLES` (B+), `KUSARIGAMI` (C+), `BOWS` (C+), `CANNONS` (C+), `SPEARS` (C), `SWORDS` (D+) | `LIGHT ARMOR` (B+)                      | `KI PULSE` (A), `SAMURAI SKILL POINTS` (B), `LIFE` (C+), `NINJUTSU POWER` (C), `KI` (F) |
-| DEXTERITY | Determines the effect and capacity of your Ninjitsu. | `KUSARIGAMA` (B+), `BOWS` (D+), `RIFLES` (D+), `CANNONS` (D+) |                                         | `NINJUTSU POWER` (A), `NINJUTSU CAPACITY` (A), `NINJA SKILL POINTS` (A), `LIFE` (C), `SAMURAI SKILL POINTS` (E) |
+| DEXTERITY | Determines the effect and capacity of your Ninjutsu. | `KUSARIGAMA` (B+), `BOWS` (D+), `RIFLES` (D+), `CANNONS` (D+) |                                         | `NINJUTSU POWER` (A), `NINJUTSU CAPACITY` (A), `NINJA SKILL POINTS` (A), `LIFE` (C), `SAMURAI SKILL POINTS` (E) |
 | MAGIC     | Determines the effect and capacity of Onmyo Magic. | None                                     |                                         | `ONMYO MAGIC POWER` (A), `ONMYO MAGIC CAPACITY` (A), `ONMYO MAGIC SKILL POINTS` (A), `VS YOKAI REALM` (A), `LIFE` (C), `DEFENSE` (C), `SAMURAI SKILL POINTS` (E) |
 | SPIRIT    | Affects the power of your Guardian Spirit. | None                                     |                                         | `GUARDIAN SPIRIT BOND` (A), `DEFENSE` (C+), `LIFE` (C), `NINJUTSU POWER` (C-), `ONMYO MAGIC POWER` (D+),`SAMURAI SKILL POINTS` (E), `VS YOKAI REALM` (E) |
 
