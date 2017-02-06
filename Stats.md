@@ -30,7 +30,7 @@ The scaling on weapons, armor, and secondary stats was determined by comparing e
 | BODY, HEART, SKILL             | `LIGHT`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `RIFLES`   |
 | BODY, HEART, STAMINA           | `HEAVY`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `CANNONS`  |
 | BODY, SKILL, STAMINA           | `LIGHT`, `HEAVY` | `SPEARS`     | `DUAL SWORDS` | `RIFLES` | `CANNONS`  |
-| SKILL, DEXTERITY               | `LIGHT`          | `KUSARIGAMA` | `DUAL SWORDS` | `RIFLES` | None or C+ |
+| HEART, SKILL, DEXTERITY        | `LIGHT`          | `KUSARIGAMA` | `DUAL SWORDS`, `SWORDS` | `RIFLES` | `BOWS` |
 | BODY, HEART, STRENGTH, STAMINA | `MEDIUM`, `HEAVY`          | `AXES`       | `SPEARS`      | `BOWS`   | `CANNONS`  |
 
 ## SECONDARY STATS
