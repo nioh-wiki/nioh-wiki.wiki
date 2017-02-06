@@ -25,13 +25,13 @@ The scaling on weapons, armor, and secondary stats was determined by comparing e
 
 > **TIP** - If you don't want to equip multiple weapons you can focus on one or two core stats instead of three or four to increase your specialization in those weapons.
 
-| CORE  | CORE      | CORE     | CORE    | ARMOR            | MELEE        | MELEE         | RANGED   | RANGED     |
-| ----- | --------- | -------- | ------- | ---------------- | ------------ | ------------- | -------- | ---------- |
-| BODY  | HEART     | SKILL    | *       | `LIGHT`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `RIFLES`   |
-| BODY  | HEART     | STAMINA  | *       | `HEAVY`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `CANNONS`  |
-| BODY  | SKILL     | STAMINA  | *       | `LIGHT`, `HEAVY` | `SPEARS`     | `DUAL SWORDS` | `RIFLES` | `CANNONS`  |
-| SKILL | DEXTERITY | *        | *       | `LIGHT`          | `KUSARIGAMA` | `DUAL SWORDS` | `RIFLES` | None or C+ |
-| BODY  | HEART     | STRENGTH | STAMINA | `HEAVY`          | `AXES`       | `SPEARS`      | `BOWS`   | `CANNONS`  |
+| CORE                           | ARMOR            | MELEE        | MELEE         | RANGED   | RANGED     |
+| ------------------------------ | ---------------- | ------------ | ------------- | -------- | ---------- |
+| BODY, HEART, SKILL             | `LIGHT`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `RIFLES`   |
+| BODY, HEART, STAMINA           | `HEAVY`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `CANNONS`  |
+| BODY, SKILL, STAMINA           | `LIGHT`, `HEAVY` | `SPEARS`     | `DUAL SWORDS` | `RIFLES` | `CANNONS`  |
+| SKILL, DEXTERITY               | `LIGHT`          | `KUSARIGAMA` | `DUAL SWORDS` | `RIFLES` | None or C+ |
+| BODY, HEART, STRENGTH, STAMINA | `HEAVY`          | `AXES`       | `SPEARS`      | `BOWS`   | `CANNONS`  |
 
 ## SECONDARY STATS
 
