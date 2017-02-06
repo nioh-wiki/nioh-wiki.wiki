@@ -18,6 +18,8 @@ I use **[Typora](https://typora.io/)** and highly recommend it for a fully featu
 
 The best source of information is to play the game yourself and write from it. Otherwise, refer to recent YouTube videos of Nioh, Twitch streams, and online sites of information such as Reddit posts. Cross check information to verify credibility. 
 
+Keep all writing objective and commentary low or zero.
+
 While attributing sources is important, in order to keep the Wiki clean and concise please put any attribution notes only in the **Edit Message field** when creating or editing a page.
 
 Check spelling and grammar of edits before saving. Keep the Wiki concise and adhere to the formatting and styling already present. (For example, all stats should be uppercase and within code tags like `THIS`).
