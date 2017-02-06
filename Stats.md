@@ -4,7 +4,7 @@
 
 ## CORE STATS
 
-There are 8 core stats, and most of them boost specific weapon and armor types more than others. You should chose your core stats carefully based on the weapons and armor type you plan to equip. Don't equip weapons if your build gives them D+ or worse, and prefer B+ for your primary weapon.
+There are 8 core stats, and most of them boost specific weapon and armor types more than others. You should chose your core stats carefully based on the weapons and armor type you plan to equip. Don't equip weapons that your build gives D+ or worse, and prefer B+ for your primary weapon.
 
 These stats can be allocated on the Level Up interface when you acquire enough `AMRITA`.
 
