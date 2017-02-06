@@ -39,7 +39,7 @@ The SECONDARY column is an estimate on each stats scaling per level. This was de
 | STAMINA, STRENGTH, SKILL                | `HEAVY`           | `AXES`, `DUAL SWORDS`                    | `CANNONS`, `RIFLES` |
 | BODY, STAMINA, SKILL                    | `LIGHT`           | `DUAL SWORDS`, `SPEARS`                  | `CANNONS`, `RIFLES` |
 | BODY, HEART, SKILL, DEXTERITY           | `LIGHT`           | `DUAL SWORDS`, `KUSARIGAMA`, `SPEARS`, `SWORDS` | `BOWS`, `RIFLES`    |
-| BODY, HEART, STAMINA, STRENGTH          | `MEDIUM`, `HEAVY` | `AXES`, `SPEARS`                         | `BOWS`, `CANNONS`   |
+| BODY, HEART, STAMINA, STRENGTH          | `MEDIUM`, `HEAVY` | `AXES`, `SPEARS`, `SWORDS`               | `BOWS`, `CANNONS`   |
 | BODY, HEART, STRENGTH, SKILL, DEXTERITY | `LIGHT`, `MEDIUM` | `AXES`,  `DUAL SWORDS`, `KUSARIGAMA`, `SPEARS`, `SWORDS` | `BOWS`, `RIFLES`    |
 
 ## SECONDARY STATS
