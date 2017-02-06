@@ -27,15 +27,20 @@ The SECONDARY column is an estimate on each stats scaling per level. This was de
 
 ### B+ SCALING ONLY BUILD EXAMPLES
 
-> **TIP** - If you don't want to equip multiple weapons you can focus on one or two core stats instead of three or four to increase your specialization in those weapons.
+> **TIP** - If you don't want to equip multiple weapons you can focus on one or two core stats instead of three or four to increase your specialization in those weapons. That said, `HEART` will probably influence most builds because it's the only stat that has a monopoly on the very valuable resource of `KI`. (Whereas `LIFE` can be obtained from many stats, not just `BODY`)
 
-| CORE                           | ARMOR             | MELEE        | MELEE                             | RANGED    | RANGED    |
-| ------------------------------ | ----------------- | ------------ | --------------------------------- | --------- | --------- |
-| BODY, HEART, SKILL             | `LIGHT`           | `SPEARS`     | `SWORDS`                          | `BOWS`    | `RIFLES`  |
-| STAMINA, STRENGTH, SKILL       | `HEAVY`           | `AXES`       | `DUAL SWORDS`                     | `CANNONS` | `RIFLES`  |
-| BODY, STAMINA, SKILL           | `LIGHT`           | `SPEARS`     | `DUAL SWORDS`                     | `CANNONS` | `RIFLES`  |
-| BODY, HEART, SKILL, DEXTERITY  | `LIGHT`           | `KUSARIGAMA` | `DUAL SWORDS`, `SWORDS`, `SPEARS` | `RIFLES`  | `BOWS`    |
-| BODY, HEART, STAMINA, STRENGTH | `MEDIUM`, `HEAVY` | `AXES`       | `SPEARS`                          | `BOWS`    | `CANNONS` |
+| CORE                                    | ARMOR             | MELEE                                    | RANGED              |
+| --------------------------------------- | ----------------- | ---------------------------------------- | ------------------- |
+| BODY, SKILL                             | `LIGHT`           | `DUAL SWORDS`, `SPEARS`                  | `RIFLES`            |
+| BODY, HEART, STRENGTH                   | `MEDIUM`          | `AXES`, `SPEARS`, `SWORDS`               | `BOWS`              |
+| HEART, STAMINA, STRENGTH                | `HEAVY`           | `AXES`, `SWORDS`                         | `CANNONS`           |
+| BODY, SKILL, DEXTERITY                  | `LIGHT`           | `DUAL SWORDS`, `KUSARIGAMA`, `SPEARS`    | `RIFLES`            |
+| BODY, HEART, SKILL                      | `LIGHT`           | `DUAL SWORDS`, `SPEARS`, `SWORDS`        | `BOWS`, `RIFLES`    |
+| STAMINA, STRENGTH, SKILL                | `HEAVY`           | `AXES`, `DUAL SWORDS`                    | `CANNONS`, `RIFLES` |
+| BODY, STAMINA, SKILL                    | `LIGHT`           | `DUAL SWORDS`, `SPEARS`                  | `CANNONS`, `RIFLES` |
+| BODY, HEART, SKILL, DEXTERITY           | `LIGHT`           | `DUAL SWORDS`, `KUSARIGAMA`, `SPEARS`, `SWORDS` | `BOWS`, `RIFLES`    |
+| BODY, HEART, STAMINA, STRENGTH          | `MEDIUM`, `HEAVY` | `AXES`, `SPEARS`                         | `BOWS`, `CANNONS`   |
+| BODY, HEART, STRENGTH, SKILL, DEXTERITY | `LIGHT`, `MEDIUM` | `AXES`,  `DUAL SWORDS`, `KUSARIGAMA`, `SPEARS`, `SWORDS` | `BOWS`, `RIFLES`    |
 
 ## SECONDARY STATS
 
