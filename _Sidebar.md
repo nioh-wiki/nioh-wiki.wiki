@@ -1,3 +1,3 @@
-| CHARACTER                          |
-| ---------------------------------- |
-| [[STATS|Stats]] |
+### CHARACTER
+
+- [[STATS|Stats]]
