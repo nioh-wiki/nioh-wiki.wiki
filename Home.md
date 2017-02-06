@@ -1,1 +1,1 @@
-Welcome to the nioh-wiki wiki!
+Welcome to the nioh-wiki!
