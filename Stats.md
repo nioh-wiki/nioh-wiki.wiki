@@ -8,30 +8,34 @@ There are 8 core stats, and most of them boost specific weapon and armor types m
 
 These stats can be allocated on the Level Up interface when you acquire enough `AMRITA`.
 
-The scaling on weapons, armor, and secondary stats was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but rather an estimation to give you a sense of how stats scale. For example, weapon subtypes may have slightly different scaling (e.g. Hammers vs  Axes).
+The WEAPONS column shows scaling based off equipment stats (`CHANGE TO ATTACK`). It doesn't account for scaling from special effects, or sub-types that may have slightly different scaling (e.g. Hammers vs  Axes).
 
-| CORE      | DESCRIPTION *(IN-GAME)*                  | WEAPONS (`ATTACK`)                       | ARMOR (`DEFENSE`)                       | SECONDARY (SCALING)                      |
-| :-------- | :--------------------------------------- | ---------------------------------------- | --------------------------------------- | ---------------------------------------- |
-| BODY      | Affects life and resistance to poison and paralysis. | `SPEARS` (B+), `RIFLES` (C+), `AXES` (D+), `KUSARIGAMA` (D+) | `LIGHT  ARMOR` (C+), `HEAVY ARMOR` (C+) | `LIFE` (A), `SAMURAI SKILL POINTS` (B), `VS POISON` (D), `VS PARALYSIS` (D) |
-| HEART     | Affects Ki.                              | `SWORDS` (B+), `BOWS` (B+), `DUAL SWORDS` (C+) |                                         | `KI` (A), `SAMURAI SKILL POINTS` (B), `LIFE` (C) |
-| STAMINA   | Affects life and how much weight you can carry. | `CANNONS` (B+), `AXES` (C+)              | `HEAVY ARMOR` (B+)                      | `EQUIPMENT WEIGHT MAX` (A), `LIFE` (B-), `SAMURAI SKILL POINTS` (B) |
-| STRENGTH  | Amount required to activate the special effects of heavier weapons and armor. | `AXES` (B+), `SPEARS` (C), `SWORDS` (D+), `DUAL SWORDS` (D+) | `MEDIUM ARMOR` (B+), `HEAVY ARMOR` (C+) | `KI PULSE` (B), `SAMURAI SKILL POINTS` (B), `LIFE` (C), `EQUIPMENT WEIGHT MAX` (F) |
-| SKILL     | The amount required to activate the special effects of more technical weapons and armor. | `DUAL SWORDS` (B+), `RIFLES` (B+), `KUSARIGAMI` (C+), `BOWS` (C+), `CANNONS` (C+), `SPEARS` (C), `SWORDS` (D+) | `LIGHT ARMOR` (B+)                      | `KI PULSE` (A), `SAMURAI SKILL POINTS` (B), `LIFE` (C+), `NINJUTSU POWER` (C), `KI` (F) |
-| DEXTERITY | Determines the effect and capacity of your Ninjutsu. | `KUSARIGAMA` (B+), `BOWS` (D+), `RIFLES` (D+), `CANNONS` (D+) |                                         | `NINJUTSU POWER` (A), `NINJUTSU CAPACITY` (A), `NINJA SKILL POINTS` (A), `LIFE` (C), `SAMURAI SKILL POINTS` (E) |
-| MAGIC     | Determines the effect and capacity of Onmyo Magic. | None                                     |                                         | `ONMYO MAGIC POWER` (A), `ONMYO MAGIC CAPACITY` (A), `ONMYO MAGIC SKILL POINTS` (A), `VS YOKAI REALM` (A), `LIFE` (C), `DEFENSE` (C), `SAMURAI SKILL POINTS` (E) |
-| SPIRIT    | Affects the power of your Guardian Spirit. | None                                     |                                         | `GUARDIAN SPIRIT BOND` (A), `DEFENSE` (C), `LIFE` (C), `NINJUTSU POWER` (C-), `ONMYO MAGIC POWER` (D+),`SAMURAI SKILL POINTS` (E), `VS YOKAI REALM` (E) |
+The ARMOR column indicates the stat is a requirement for that armor type.
+
+The SECONDARY column is an estimate on each stats scaling per level. This was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but an estimation to give you a sense of how stats scale per level.
+
+| CORE      | DESCRIPTION *(IN-GAME)*                  | WEAPONS (SCALING)                        | ARMOR                         | SECONDARY (SCALING)                      |
+| :-------- | :--------------------------------------- | ---------------------------------------- | ----------------------------- | ---------------------------------------- |
+| BODY      | Affects life and resistance to poison and paralysis. | `SPEARS` (B+), `RIFLES` (C+), `AXES` (D+), `KUSARIGAMA` (D+) | `LIGHT ARMOR`, `MEDIUM ARMOR` | `LIFE` (A), `SAMURAI SKILL POINTS` (B), `VS POISON` (D), `VS PARALYSIS` (D) |
+| HEART     | Affects Ki.                              | `SWORDS` (B+), `BOWS` (B+), `DUAL SWORDS` (C+) |                               | `KI` (A), `SAMURAI SKILL POINTS` (B), `LIFE` (C) |
+| STAMINA   | Affects life and how much weight you can carry. | `CANNONS` (B+), `AXES` (C+)              | `HEAVY ARMOR`                 | `EQUIPMENT WEIGHT MAX` (A), `LIFE` (B-), `SAMURAI SKILL POINTS` (B) |
+| STRENGTH  | Amount required to activate the special effects of heavier weapons and armor. | `AXES` (B+), `SPEARS` (C), `SWORDS` (D+), `DUAL SWORDS` (D+) | `MEDIUM ARMOR`, `HEAVY ARMOR` | `KI PULSE` (B), `SAMURAI SKILL POINTS` (B), `LIFE` (C), `EQUIPMENT WEIGHT MAX` (F) |
+| SKILL     | The amount required to activate the special effects of more technical weapons and armor. | `DUAL SWORDS` (B+), `RIFLES` (B+), `KUSARIGAMI` (C+), `BOWS` (C+), `CANNONS` (C+), `SPEARS` (C), `SWORDS` (D+) | `LIGHT ARMOR`                 | `KI PULSE` (A), `SAMURAI SKILL POINTS` (B), `LIFE` (C+), `NINJUTSU POWER` (C), `KI` (F) |
+| DEXTERITY | Determines the effect and capacity of your Ninjutsu. | `KUSARIGAMA` (B+), `BOWS` (D+), `RIFLES` (D+), `CANNONS` (D+) |                               | `NINJUTSU POWER` (A), `NINJUTSU CAPACITY` (A), `NINJA SKILL POINTS` (A), `LIFE` (C), `SAMURAI SKILL POINTS` (E) |
+| MAGIC     | Determines the effect and capacity of Onmyo Magic. | None                                     |                               | `ONMYO MAGIC POWER` (A), `ONMYO MAGIC CAPACITY` (A), `ONMYO MAGIC SKILL POINTS` (A), `VS YOKAI REALM` (A), `LIFE` (C), `DEFENSE` (C), `SAMURAI SKILL POINTS` (E) |
+| SPIRIT    | Affects the power of your Guardian Spirit. | None                                     |                               | `GUARDIAN SPIRIT BOND` (A), `DEFENSE` (C), `LIFE` (C), `NINJUTSU POWER` (C-), `ONMYO MAGIC POWER` (D+),`SAMURAI SKILL POINTS` (E), `VS YOKAI REALM` (E) |
 
 ### B+ SCALING ONLY BUILD EXAMPLES
 
 > **TIP** - If you don't want to equip multiple weapons you can focus on one or two core stats instead of three or four to increase your specialization in those weapons.
 
-| CORE                           | ARMOR            | MELEE        | MELEE         | RANGED   | RANGED     |
-| ------------------------------ | ---------------- | ------------ | ------------- | -------- | ---------- |
-| BODY, HEART, SKILL             | `LIGHT`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `RIFLES`   |
-| BODY, HEART, STAMINA           | `HEAVY`          | `SPEARS`     | `SWORDS`      | `BOWS`   | `CANNONS`  |
-| BODY, SKILL, STAMINA           | `LIGHT`, `HEAVY` | `SPEARS`     | `DUAL SWORDS` | `RIFLES` | `CANNONS`  |
-| HEART, SKILL, DEXTERITY        | `LIGHT`          | `KUSARIGAMA` | `DUAL SWORDS`, `SWORDS` | `RIFLES` | `BOWS` |
-| BODY, HEART, STRENGTH, STAMINA | `MEDIUM`, `HEAVY`          | `AXES`       | `SPEARS`      | `BOWS`   | `CANNONS`  |
+| CORE                           | ARMOR             | MELEE        | MELEE                             | RANGED    | RANGED    |
+| ------------------------------ | ----------------- | ------------ | --------------------------------- | --------- | --------- |
+| BODY, HEART, SKILL             | `LIGHT`           | `SPEARS`     | `SWORDS`                          | `BOWS`    | `RIFLES`  |
+| STAMINA, STRENGTH, SKILL       | `HEAVY`           | `AXES`       | `DUAL SWORDS`                     | `CANNONS` | `RIFLES`  |
+| BODY, STAMINA, SKILL           | `LIGHT`           | `SPEARS`     | `DUAL SWORDS`                     | `CANNONS` | `RIFLES`  |
+| BODY, HEART, SKILL, DEXTERITY  | `LIGHT`           | `KUSARIGAMA` | `DUAL SWORDS`, `SWORDS`, `SPEARS` | `RIFLES`  | `BOWS`    |
+| BODY, HEART, STAMINA, STRENGTH | `MEDIUM`, `HEAVY` | `AXES`       | `SPEARS`                          | `BOWS`    | `CANNONS` |
 
 ## SECONDARY STATS
 
@@ -43,8 +47,8 @@ Increasing core stats will increase secondary stats. These stats may also be aff
 | ------------------------ | ---------------------------------------- | ---------------------------------------- |
 | LIFE                     | Your maximum health points.              | `BODY` (A), `STAMINA` (B-), `SKILL` (C+), `HEART` (C), `STRENGTH` (C), `DEXTERITY` (C), `MAGIC` (C), `SPIRIT` (C) |
 | KI                       | Your energy pool for performing actions. You consume Ki when attacking, dodging, guarding an attack, or being hit by an attack. Ki regenerates over time. Higher Ki values will let you perform more actions before running out of Ki. If your Ki reaches zero you will be momentarily incapacitated and your Ki will regenerate after a second, therefore you should never let your Ki run empty. You can replenish Ki more quickly by performing a `KI BURST`. Ki usage varies by your Stance. | `HEART` (A), `SKILL` (F)                 |
-| ATTACK                   | Melee or ranged attack power. Affects how much damage your weapons deal against enemies. | Varies by weapon type.                   |
-| DEFENSE                  | Affects how much damage you receive from attacks. | `SPIRIT` (C) , `MAGIC` (C), Varies by armor type. |
+| ATTACK                   | Melee or ranged attack power. Affects how much damage your weapons deal against enemies. | Varies by weapon.                        |
+| DEFENSE                  | Affects how much damage you receive from attacks. | `SPIRIT` (C) , `MAGIC` (C), Varies by armor. |
 | EQUIPMENT WEIGHT MAX     | Higher values allow you to equip heavier weapons and armor. | `STAMINA` (A), `STRENGTH` (F)            |
 | EQUIPMENT WEIGHT RATE    | Your current `EQUIPMENT WEIGHT` divided by `EQUIPMENT WEIGHT MAX`. This value determines your `AGILITY`. |                                          |
 | KI PULSE                 | Higher values increase the amount of `KI` restored by a `KI PULSE`. | `SKILL` (A), `STRENGTH` (B)              |
