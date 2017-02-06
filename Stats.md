@@ -8,7 +8,7 @@ There are 8 core stats, and most of them boost specific weapon and armor types m
 
 These stats can be allocated on the Level Up interface when you acquire enough `AMRITA`.
 
-The scaling on weapons, armor, and secondary stats was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but rather an estimation to give you a sense of how stats scale.
+The scaling on weapons, armor, and secondary stats was determined by comparing each stat relative to one another when leveled to 56 individually. They're not an exact reference of in-game scaling, but rather an estimation to give you a sense of how stats scale. For example, weapon subtypes may have slightly different scaling (e.g. Hammers vs  Axes).
 
 | CORE      | DESCRIPTION *(IN-GAME)*                  | WEAPONS (`ATTACK`)                       | ARMOR (`DEFENSE`)                       | SECONDARY (SCALING)                      |
 | :-------- | :--------------------------------------- | ---------------------------------------- | --------------------------------------- | ---------------------------------------- |
